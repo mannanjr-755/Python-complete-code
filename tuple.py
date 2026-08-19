@@ -1,0 +1,6 @@
+a = (10, 3245544, "Abdul", "Mannan",)
+print(type(a))
+no = a.count("Abdul")
+print(no)
+i = a.index(3245544)
+print(i)
